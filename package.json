@@ -1,0 +1,23 @@
+{
+  "name": "ai-crm",
+  "version": "0.1.0",
+  "description": "Ai CRM — Autonomous AI-powered CRM platform with contact & pipeline management, AI lead scoring, predictive deal forecasting, sentiment & intent detection, automated follow-up drafting, workflow triggers, and conversational CRM analytics.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/",
+    "streak": "node scripts/streak-runner.js"
+  },
+  "keywords": [
+    "ai",
+    "crm",
+    "lead-scoring",
+    "sales-pipeline",
+    "forecasting",
+    "sentiment-analysis",
+    "automation"
+  ],
+  "author": "legion0069",
+  "license": "MIT",
+  "dependencies": {}
+}

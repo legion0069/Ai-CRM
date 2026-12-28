@@ -1,0 +1,166 @@
+{
+  "projectName": "Ai CRM",
+  "repoName": "Ai-CRM",
+  "repoOwner": "legion0069",
+  "currentDay": 1,
+  "totalDays": 30,
+  "commitsPerDay": 6,
+  "cronTime": "11:30",
+  "timezone": "Asia/Kolkata",
+  "status": "active",
+  "lastRunDate": null,
+  "totalCommitsPushed": 0,
+  "plan": [
+    {
+      "day": 1,
+      "title": "Project Setup, Architecture & CRM Domain Schemas",
+      "description": "Scaffold repository structure, core schemas for leads, contacts, accounts, deals, activities, users, and automated test framework."
+    },
+    {
+      "day": 2,
+      "title": "Contact & Account Management Repository (CRUD & Deduplication)",
+      "description": "Implement persistent contact and company account stores with tagging, custom fields, relational linking, and email/domain deduplication."
+    },
+    {
+      "day": 3,
+      "title": "Lead Capture Pipeline & Multi-Source Ingestion Engine",
+      "description": "Build lead ingestion connectors for web forms, CSV imports, inbound webhooks, and referral sources with normalization and validation."
+    },
+    {
+      "day": 4,
+      "title": "Deal & Sales Pipeline Stage State Machine",
+      "description": "Create configurable sales pipelines with stage transitions, validation guards, probability defaults, aging alerts, and audit timestamps."
+    },
+    {
+      "day": 5,
+      "title": "Interaction Timeline & Omnichannel Activity Logger",
+      "description": "Track emails, calls, meetings, notes, and status changes in a chronological activity stream linked across contacts, accounts, and deals."
+    },
+    {
+      "day": 6,
+      "title": "Data Enrichment & Company Firmographic Resolver",
+      "description": "Enrich lead and account records with industry, company size, funding stage, tech stack tags, and social profile metadata."
+    },
+    {
+      "day": 7,
+      "title": "AI Lead Scoring Engine (Engagement & Fit Signals)",
+      "description": "Compute weighted 0-100 lead scores combining ICP firmographic fit, behavioral engagement events, recency decay, and explainable factor breakdowns."
+    },
+    {
+      "day": 8,
+      "title": "Predictive Deal Closing Probability & Win/Loss Estimator",
+      "description": "Predict deal win likelihood from stage velocity, stakeholder engagement, deal size anomalies, and historical cohort conversion rates."
+    },
+    {
+      "day": 9,
+      "title": "Natural Language Email & Call Transcript Parser",
+      "description": "Extract structured entities, objections, competitor mentions, budget cues, and timeline commitments from emails and meeting transcripts."
+    },
+    {
+      "day": 10,
+      "title": "Sentiment Analysis & Buying-Intent Detector",
+      "description": "Score customer message sentiment polarity, urgency levels, and buying-intent signals to flag hot prospects and escalating risks early."
+    },
+    {
+      "day": 11,
+      "title": "AI Next-Best-Action & Follow-Up Recommendation Engine",
+      "description": "Recommend prioritized rep actions such as follow-up timing, stakeholder outreach, discount guardrails, and stale-deal revival plays."
+    },
+    {
+      "day": 12,
+      "title": "Automated Personalized Email Draft Generator",
+      "description": "Generate context-aware outreach, follow-up, and re-engagement email drafts tailored to persona, deal stage, and prior interactions."
+    },
+    {
+      "day": 13,
+      "title": "Smart Conversation Summarizer & Action-Item Extractor",
+      "description": "Condense long email threads and call notes into concise executive summaries with assigned next steps and due-date extraction."
+    },
+    {
+      "day": 14,
+      "title": "Customer Segmentation & Dynamic Cohort Builder",
+      "description": "Define rule-based and AI-assisted dynamic segments using lifecycle stage, spend, engagement frequency, industry, and health scores."
+    },
+    {
+      "day": 15,
+      "title": "Churn Risk Prediction & Health Score Monitor",
+      "description": "Track post-sale account health using ticket trends, usage drops, renewal proximity, and negative sentiment to trigger retention alerts."
+    },
+    {
+      "day": 16,
+      "title": "Revenue Forecasting & Quota Attainment Engine",
+      "description": "Roll up weighted pipeline forecasts by rep, team, region, and quarter with commit/best-case/upside categories and scenario deltas."
+    },
+    {
+      "day": 17,
+      "title": "Task Automation & No-Code Workflow Trigger Rules",
+      "description": "Build event-driven automation engine (when trigger, if condition, then action) for lead routing, SLA escalations, and auto-tagging."
+    },
+    {
+      "day": 18,
+      "title": "Calendar Sync, Meeting Scheduler & Smart Reminders",
+      "description": "Implement availability slots, booking links, follow-up task reminders, and automated pre-meeting briefing cards."
+    },
+    {
+      "day": 19,
+      "title": "AI Chat Assistant (Ask Your CRM Natural Language Query)",
+      "description": "Build conversational query engine translating natural language questions into safe structured CRM filters, aggregations, and summaries."
+    },
+    {
+      "day": 20,
+      "title": "Duplicate Detection & Entity Resolution Engine",
+      "description": "Detect fuzzy duplicate contacts and accounts using normalized Levenshtein/Jaro-Winkler similarity with safe merge preview workflows."
+    },
+    {
+      "day": 21,
+      "title": "Role-Based Access Control (RBAC), Audit Logs & Security Layer",
+      "description": "Enforce workspace roles (Admin, Manager, Rep, Viewer), record-level ownership rules, JWT auth guards, and immutable change audit trails."
+    },
+    {
+      "day": 22,
+      "title": "CRM REST API Layer & Webhook Event Dispatcher",
+      "description": "Expose modular REST endpoints for leads, contacts, accounts, deals, scoring, and forecasts plus signed outbound webhook delivery with retries."
+    },
+    {
+      "day": 23,
+      "title": "External Integrations Adapter (Email, Slack & CSV/JSON Sync)",
+      "description": "Provide pluggable adapters for SMTP/IMAP thread sync, Slack deal-room notifications, and bidirectional CSV/JSON bulk import-export."
+    },
+    {
+      "day": 24,
+      "title": "Interactive Web UI: Pipeline Kanban Board & Deal Inspector",
+      "description": "Build drag-and-drop sales pipeline board with stage totals, quick filters, probability badges, and slide-over deal detail drawer."
+    },
+    {
+      "day": 25,
+      "title": "Interactive Web UI: Contact 360 View & Activity Timeline",
+      "description": "Create unified customer profile view displaying firmographics, linked deals, chronological activity feed, and inline note/email composer."
+    },
+    {
+      "day": 26,
+      "title": "Interactive Web UI: AI Insights Panel & Lead Score Visualizer",
+      "description": "Add interactive AI copilot sidebar showing lead score breakdowns, sentiment trend sparklines, next-best actions, and one-click draft insertion."
+    },
+    {
+      "day": 27,
+      "title": "Executive Analytics Dashboard: Funnel Velocity & Rep Performance",
+      "description": "Build analytics dashboard covering conversion funnels, average sales cycle length, forecast accuracy, win/loss reasons, and rep leaderboards."
+    },
+    {
+      "day": 28,
+      "title": "End-to-End Integration Testing & High-Volume Load Benchmarks",
+      "description": "Add comprehensive integration tests simulating 10k+ contacts, concurrent pipeline transitions, AI scoring pipelines, and query latency benchmarks."
+    },
+    {
+      "day": 29,
+      "title": "GDPR Privacy Controls, Encryption & Caching Optimization",
+      "description": "Implement consent tracking, data export/erasure workflows, field-level PII protection, and in-memory/LRU caching for hot CRM queries."
+    },
+    {
+      "day": 30,
+      "title": "Production Packaging, Documentation & v1.0.0 Release",
+      "description": "Finalize CLI tooling, OpenAPI/API specs, deployment templates, operator user guide, benchmark report, and official v1.0.0 release."
+    }
+  ],
+  "history": []
+}
