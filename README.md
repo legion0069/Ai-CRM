@@ -1,6 +1,6 @@
 # Ai-CRM
 
-[![Daily Automation](https://img.shields.io/badge/Daily%20Cron-11%3A30%20AM%20IST-brightgreen?style=for-the-badge&logo=clockify)](https://console.cron-job.org/jobs)
+[![Daily Automation](https://img.shields.io/badge/Daily%20Schedule-11%3A30%20AM%20IST-brightgreen?style=for-the-badge&logo=githubactions)](https://github.com/legion0069/Ai-CRM/actions)
 [![Roadmap](https://img.shields.io/badge/Roadmap-30%20Days%20Autonomous-blue?style=for-the-badge&logo=target)](https://legion0069.github.io/Automation/)
 [![Commits Per Day](https://img.shields.io/badge/Commits-6%2Fday-purple?style=for-the-badge&logo=git)](https://github.com/legion0069/Ai-CRM/actions)
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Automation-orange?style=for-the-badge&logo=github)](https://legion0069.github.io/Automation/)
@@ -21,12 +21,13 @@ flowchart TD
 
 ---
 
-## Daily Automation Schedule (cron-job.org)
+## Daily Automation Schedule (GitHub Actions)
 
-- **Schedule**: **Daily at 11:30 AM IST (11:30 IST / 06:00 UTC)**
-- **Target Endpoint**: `https://api.github.com/repos/legion0069/Ai-CRM/actions/workflows/daily-streak.yml/dispatches`
-- **Method**: `POST`
-- **Body**: `{"ref":"main"}`
+Runs automatically using GitHub Actions' built-in `schedule` trigger on `main` (no external cron service required):
+
+- **Schedule**: **Daily at 11:30 AM IST (`0 6 * * *` UTC)**
+- **Workflow**: [`.github/workflows/daily-streak.yml`](.github/workflows/daily-streak.yml)
+- **Manual Trigger**: Available anytime via **Actions → Ai CRM Daily Streak → Run workflow**
 - **Commits per Day**: `6` (across domain logic, controllers, validation/schema, utilities, tests, and milestone docs)
 
 ---

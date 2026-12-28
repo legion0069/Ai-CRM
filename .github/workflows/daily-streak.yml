@@ -1,7 +1,11 @@
 name: Ai CRM Daily Streak (11:30 AM IST)
 
 on:
-  # Primary: Instant external triggers (cron-job.org / curl / REST API dispatches)
+  # Built-in GitHub Actions schedule: Daily at 11:30 AM IST (06:00 UTC)
+  schedule:
+    - cron: '0 6 * * *'
+
+  # Manual trigger from the GitHub Actions tab
   workflow_dispatch:
     inputs:
       milestone:
@@ -17,9 +21,6 @@ on:
         required: false
         type: boolean
         default: false
-
-  repository_dispatch:
-    types: [daily-streak, cron-trigger]
 
 permissions:
   contents: write
