@@ -35,7 +35,7 @@ Runs automatically using GitHub Actions' built-in `schedule` trigger on `main` (
 ## 30-Day Autonomous Development Roadmap
 
 - [x] **Day 1**: Project Setup, Architecture & CRM Domain Schemas
-- [ ] **Day 2**: Contact & Account Management Repository (CRUD & Deduplication)
+- [x] **Day 2**: Contact & Account Management Repository (CRUD & Deduplication)
 - [ ] **Day 3**: Lead Capture Pipeline & Multi-Source Ingestion Engine
 - [ ] **Day 4**: Deal & Sales Pipeline Stage State Machine
 - [ ] **Day 5**: Interaction Timeline & Omnichannel Activity Logger
