@@ -36,7 +36,7 @@ Runs automatically using GitHub Actions' built-in `schedule` trigger on `main` (
 
 - [x] **Day 1**: Project Setup, Architecture & CRM Domain Schemas
 - [x] **Day 2**: Contact & Account Management Repository (CRUD & Deduplication)
-- [ ] **Day 3**: Lead Capture Pipeline & Multi-Source Ingestion Engine
+- [x] **Day 3**: Lead Capture Pipeline & Multi-Source Ingestion Engine
 - [ ] **Day 4**: Deal & Sales Pipeline Stage State Machine
 - [ ] **Day 5**: Interaction Timeline & Omnichannel Activity Logger
 - [ ] **Day 6**: Data Enrichment & Company Firmographic Resolver
